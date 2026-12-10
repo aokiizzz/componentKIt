@@ -8,7 +8,7 @@ import com.example.componentkit.R
 
 val provider = GoogleFont.Provider(
     providerAuthority = "com.google.android.gms.fonts",
-    providerPackage = "com.google.android.gms",
+    providerPackage = "com.google.android.gms",gg
     certificates = R.array.com_google_android_gms_fonts_certs
 )
 
